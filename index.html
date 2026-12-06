@@ -152,20 +152,20 @@
   </section>
 
   <div class="stats" aria-label="Summary">
-    <div class="stat"><b>14</b><span>Live projects on this page</span></div>
-    <div class="stat"><b>18</b><span>Live links — including mirror links &amp; an Android APK download</span></div>
+    <div class="stat"><b>16</b><span>Live projects on this page</span></div>
+    <div class="stat"><b>20</b><span>Live links — including mirror links &amp; an Android APK download</span></div>
     <div class="stat"><b>6</b><span>Platforms — custom domain, Vercel, Streamlit, Render, GitHub Pages &amp; Cloudflare</span></div>
     <div class="stat"><b>31</b><span>Repositories on GitHub in total</span></div>
   </div>
 
   <div class="filters" role="group" aria-label="Filter projects">
     <label>Show</label>
-    <button class="pill" data-filter="all" aria-pressed="true">All · 14</button>
-    <button class="pill" data-filter="product" aria-pressed="false">AI Products · 4</button>
+    <button class="pill" data-filter="all" aria-pressed="true">All · 16</button>
+    <button class="pill" data-filter="product" aria-pressed="false">AI Products · 5</button>
     <button class="pill" data-filter="model" aria-pressed="false">Prediction Models · 6</button>
-    <button class="pill" data-filter="platform" aria-pressed="false">Platforms · 3</button>
+    <button class="pill" data-filter="platform" aria-pressed="false">Platforms · 4</button>
     <button class="pill" data-filter="site" aria-pressed="false">Websites · 1</button>
-    <span class="count-note" id="countNote">Showing all 14 projects</span>
+    <span class="count-note" id="countNote">Showing all 16 projects</span>
   </div>
 
   <main class="grid" id="grid">
@@ -184,6 +184,42 @@
         <div class="url-row"><span class="url">abdulqadeerml.com</span></div>
         <div class="actions">
           <a class="btn btn-open" href="https://abdulqadeerml.com/" target="_blank" rel="noopener">Open Live →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- EduFlow OS -->
+    <article class="card" data-cat="platform">
+      <div class="card-top">
+        <div class="icon" style="background:#e0e7ff" aria-hidden="true">🏫</div>
+        <span class="live"><span class="dot"></span> Live</span>
+      </div>
+      <p class="cat" style="margin-top:16px">Platform · School Management</p>
+      <h2><a href="https://eduflow-os.vercel.app/" target="_blank" rel="noopener">EduFlow OS</a></h2>
+      <p class="desc">Multi-tenant school management platform covering students, attendance, fees, exams, staff, leave, payroll and school accounts in one system, with a live demo school to explore.</p>
+      <div class="tags"><span class="tag">School Management</span><span class="tag">Attendance &amp; Fees</span><span class="tag">Payroll</span><span class="tag">Multi-Tenant</span></div>
+      <div class="links">
+        <div class="url-row"><span class="url">eduflow-os.vercel.app</span></div>
+        <div class="actions">
+          <a class="btn btn-open" href="https://eduflow-os.vercel.app/" target="_blank" rel="noopener">Open Live →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slotora -->
+    <article class="card" data-cat="product">
+      <div class="card-top">
+        <div class="icon" style="background:#ccfbf1" aria-hidden="true">🦷</div>
+        <span class="live"><span class="dot"></span> Live</span>
+      </div>
+      <p class="cat" style="margin-top:16px">AI Product · Dental Clinics</p>
+      <h2><a href="https://slotora-wheat.vercel.app/" target="_blank" rel="noopener">Slotora</a></h2>
+      <p class="desc">WhatsApp-first appointment recovery for dental clinics — cancelled and no-show slots are offered to suitable waitlist patients so chairs stay filled. Currently onboarding its first clinics in early access.</p>
+      <div class="tags"><span class="tag">Appointment Recovery</span><span class="tag">Waitlist Refill</span><span class="tag">Dental Clinics</span></div>
+      <div class="links">
+        <div class="url-row"><span class="url">slotora-wheat.vercel.app</span></div>
+        <div class="actions">
+          <a class="btn btn-open" href="https://slotora-wheat.vercel.app/" target="_blank" rel="noopener">Open Live →</a>
         </div>
       </div>
     </article>
@@ -448,7 +484,7 @@
   var pills = document.querySelectorAll('.pill');
   var cards = document.querySelectorAll('#grid .card');
   var note = document.getElementById('countNote');
-  var names = {all:'all 14 projects', product:'4 AI products', model:'6 prediction models', platform:'3 platforms', site:'1 website'};
+  var names = {all:'all 16 projects', product:'5 AI products', model:'6 prediction models', platform:'4 platforms', site:'1 website'};
   pills.forEach(function(p){
     p.addEventListener('click', function(){
       pills.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
