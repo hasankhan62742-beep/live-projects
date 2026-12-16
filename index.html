@@ -152,20 +152,20 @@
   </section>
 
   <div class="stats" aria-label="Summary">
-    <div class="stat"><b>22</b><span>Live projects on this page</span></div>
-    <div class="stat"><b>26</b><span>Live links — including mirror links &amp; an Android APK download</span></div>
+    <div class="stat"><b>23</b><span>Live projects on this page</span></div>
+    <div class="stat"><b>27</b><span>Live links — including mirror links &amp; an Android APK download</span></div>
     <div class="stat"><b>6</b><span>Platforms — custom domain, Vercel, Streamlit, Render, GitHub Pages &amp; Cloudflare</span></div>
     <div class="stat"><b>31</b><span>Repositories on GitHub in total</span></div>
   </div>
 
   <div class="filters" role="group" aria-label="Filter projects">
     <label>Show</label>
-    <button class="pill" data-filter="all" aria-pressed="true">All · 22</button>
+    <button class="pill" data-filter="all" aria-pressed="true">All · 23</button>
     <button class="pill" data-filter="product" aria-pressed="false">AI Products · 8</button>
     <button class="pill" data-filter="model" aria-pressed="false">Prediction Models · 9</button>
-    <button class="pill" data-filter="platform" aria-pressed="false">Platforms · 4</button>
+    <button class="pill" data-filter="platform" aria-pressed="false">Platforms · 5</button>
     <button class="pill" data-filter="site" aria-pressed="false">Websites · 1</button>
-    <span class="count-note" id="countNote">Showing all 22 projects</span>
+    <span class="count-note" id="countNote">Showing all 23 projects</span>
   </div>
 
   <main class="grid" id="grid">
@@ -184,6 +184,24 @@
         <div class="url-row"><span class="url">abdulqadeerml.com</span></div>
         <div class="actions">
           <a class="btn btn-open" href="https://abdulqadeerml.com/" target="_blank" rel="noopener">Open Live →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- GU ThesisTrack -->
+    <article class="card" data-cat="platform">
+      <div class="card-top">
+        <div class="icon" style="background:#dcfce7" aria-hidden="true">🎓</div>
+        <span class="live"><span class="dot"></span> Live</span>
+      </div>
+      <p class="cat" style="margin-top:16px">Platform · Research Governance</p>
+      <h2><a href="https://gu-thesistrack.vercel.app/" target="_blank" rel="noopener">GU ThesisTrack</a></h2>
+      <p class="desc">Research lifecycle &amp; thesis governance for Ghazi University — every MPhil/PhD thesis tracked through 28 stages from proposal to degree, with BASR workflow, role-based approvals and email notifications at every step. <strong>Prototype — Proposed for Ghazi University.</strong></p>
+      <div class="tags"><span class="tag">28-Stage Workflow</span><span class="tag">BASR Decisions</span><span class="tag">Email Notifications</span><span class="tag">Role-Based Access</span></div>
+      <div class="links">
+        <div class="url-row"><span class="url">gu-thesistrack.vercel.app</span></div>
+        <div class="actions">
+          <a class="btn btn-open" href="https://gu-thesistrack.vercel.app/" target="_blank" rel="noopener">Open Live →</a>
         </div>
       </div>
     </article>
@@ -593,7 +611,7 @@
   var pills = document.querySelectorAll('.pill');
   var cards = document.querySelectorAll('#grid .card');
   var note = document.getElementById('countNote');
-  var names = {all:'all 22 projects', product:'8 AI products', model:'9 prediction models', platform:'4 platforms', site:'1 website'};
+  var names = {all:'all 23 projects', product:'8 AI products', model:'9 prediction models', platform:'5 platforms', site:'1 website'};
   pills.forEach(function(p){
     p.addEventListener('click', function(){
       pills.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
